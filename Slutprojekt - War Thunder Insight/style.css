@@ -1,0 +1,45 @@
+.highlight {
+    color: green;
+}
+.header {
+    text-align: center;
+    background-color: darkslategrey;
+    padding: 10px;
+}
+.content{
+    background-color: rgb(142, 210, 24);
+    display: block;
+    width: 200px;
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    margin-top: 10%;
+    margin-bottom: 15%;
+}
+
+body{
+    margin: auto;
+    background-color: rgb(251, 232, 208);
+}
+h2{
+    text-align: center;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+p{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.content a:link, .content a:visited{
+    text-decoration: none;
+    color: black;
+}
+.content a:focus, .content a:hover{
+    color: aquamarine;
+    text-decoration: underline;
+}
+html{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
